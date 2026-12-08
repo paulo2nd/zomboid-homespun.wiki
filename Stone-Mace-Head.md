@@ -1,4 +1,4 @@
-The base game's Stone Mace Head, with a new recipe that needs no metal tools: a stone maul or any hammer, and a crude chisel. Same skill as the base recipe, but slower, and the head comes out with **30% less condition**. Assemble the mace with the game's own recipe.
+The base game's Stone Mace Head, with a new recipe that needs no metal tools: a stone maul or a heavy hammer (club hammer or sledgehammer), and a crude chisel. Same skill as the base recipe, but slower, and the head comes out with **30% less condition**. Assemble the mace with the game's own recipe.
 
 ## How to get it
 
@@ -7,7 +7,7 @@ The base game's Stone Mace Head, with a new recipe that needs no metal tools: a 
 | | |
 |---|---|
 | **Ingredients** | 1 × Large Smooth Flat Stone |
-| **Tools (kept)** | Stone maul, club hammer, sledgehammer, hammer or hammer stone (wears a little)<br>Crude chisel or mason's chisel (wears a little) |
+| **Tools (kept)** | Stone maul, club hammer or sledgehammer (wears a little)<br>Crude chisel or mason's chisel (wears a little) |
 | **Where** | Any surface (table, counter, crate...) (can also be done on the floor) |
 | **Skill required** | Masonry 8 |
 | **Time** | 390 |
