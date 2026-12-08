@@ -2,21 +2,21 @@
 
 **Carving**
 
-- [Wooden Peg](Wooden-Peg)
-- [Wooden Wedge](Wooden-Wedge)
+- [Tallow-Sealed Wooden Lid](Tallow-Sealed-Lid)
 - [Wooden Door Pull](Wooden-Door-Pull)
-- [Wooden Lever](Wooden-Lever)
+- [Wooden Peg](Wooden-Peg)
+- [Bone Buckle](Bone-Buckle)
+- [Reinforced Wooden Tongs](Reinforced-Wooden-Tongs)
 - [Wooden Gambrel](Wooden-Gambrel)
 - [Wooden Glass Jacks](Wooden-Glass-Jacks)
-- [Reinforced Wooden Tongs](Reinforced-Wooden-Tongs)
-- [Tallow-Sealed Wooden Lid](Tallow-Sealed-Lid)
 - [Bone Shears](Bone-Shears)
-- [Bone Buckle](Bone-Buckle)
+- [Wooden Wedge](Wooden-Wedge)
+- [Wooden Lever](Wooden-Lever)
 
 **Carpentry**
 
-- [Rough Plank](Rough-Plank)
 - [Leather Hinge](Leather-Hinge)
+- [Rough Plank](Rough-Plank)
 
 **Assembly**
 
@@ -28,17 +28,17 @@
 
 **Pottery**
 
+- [Clay Baking Tray and Cookies](Clay-Baking-Tray)
 - [Clay Cooking Pot](Clay-Cooking-Pot)
 - [Clay Frying Pan](Clay-Frying-Pan)
-- [Clay Baking Tray and Cookies](Clay-Baking-Tray)
 - [Clay Oil Lamp](Clay-Oil-Lamp)
 
 **Cooking**
 
 - [Animal Fat](Animal-Fat)
+- [Jar of Vegetables in Fat](Jar-of-Vegetables-in-Fat)
 - [Tallow](Tallow)
 - [Hide Glue](Hide-Glue)
-- [Jar of Vegetables in Fat](Jar-of-Vegetables-in-Fat)
 
 **Fire**
 
@@ -47,8 +47,8 @@
 
 **Tailoring**
 
-- [Tallow-Treated Twine](Tallow-Treated-Twine)
 - [Leather Canteen](Leather-Canteen)
+- [Tallow-Treated Twine](Tallow-Treated-Twine)
 
 **Building menu**
 
@@ -56,9 +56,9 @@
 
 **New recipes for existing items**
 
-- [Stone Mace Head (no metal tools)](Stone-Mace-Head)
 - [Fishing Net (treated twine)](Fishing-Net)
 - [Wire (draw plate)](Wire)
+- [Stone Mace Head (no metal tools)](Stone-Mace-Head)
 
 **More**
 
