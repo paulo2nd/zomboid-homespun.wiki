@@ -14,10 +14,13 @@ All options are on the **Homespun** page of the sandbox settings. They are read 
 | Carving level for wedges | 5 | 2 to 7 | Carving level required to carve wooden wedges. |
 | Hide glue per repair | 3 | 3 to 5 | Hide glue uses per repair (store-bought glue uses 2). |
 | Treated twine and fishing net | on | on / off | Enables tallow-treated twine and the fishing net made with it. |
-| Preserves and net need learning | on | on / off | The jar with wooden lid and the treated-twine net must be learned like the vanilla recipes (magazine or skill). Off: known from the start. |
+| Preserves and net need learning | on | on / off | Preserving vegetables in fat and the treated-twine net must be learned like the vanilla recipes (magazine or skill). Off: known from the start. |
 | Wooden Lever | on | on / off | Enables the wooden lever (removes barricades). |
 | Wooden Lever: Carving level | 7 | 5 to 9 | Carving level required to carve the wooden lever. |
 | Stone Hoe: durability | 4 | 2 to 9 | Durability of new stone hoes (metal hoe: 10). |
 | Wooden Glass Jacks: durability | 3 | 1 to 5 | Durability of new wooden glass jacks. |
 | Bone Buckle | on | on / off | Leather and belt recipes also accept the bone buckle, and it can be carved. |
 | Wooden Gambrel | on | on / off | The butcher hook also accepts the wooden gambrel, and it can be carved. |
+| Clay Oil Lamp: duration | 1.0 | 0.5 to 1.4 | Multiplier on how long a refill of the clay oil lamp burns. Even at the maximum, each tallow lasts less than a hurricane lantern refill. |
+| Reinforced Wooden Tongs: durability | 5 | 2 to 9 | Durability of new reinforced wooden tongs. |
+| Sharpened Bone Comb: durability | 5 | 2 to 9 | Durability of new sharpened bone combs (metal sheep shears: 10). |

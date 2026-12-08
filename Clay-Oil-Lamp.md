@@ -38,7 +38,7 @@ Hand-shaped clay lamp, fired in a kiln. It comes out of the kiln **empty**: refi
 
 | | |
 |---|---|
-| **Ingredients** | 1 × [Clay Oil Lamp](Clay-Oil-Lamp) (must not be empty)<br>1 × fire starter (lighter, matches, lit candle, lit torch...) |
+| **Ingredients** | 1 × [Clay Oil Lamp](Clay-Oil-Lamp) (must not be empty)<br>1 × Lighter, Lighter - Disposable, Lighter - BBQ, Lighter - Improvised Battery, Magnesium Firestarter, Matchbox, Matchbook, Lit Candle, [Lit Tallow Candle](Tallow-Candle) or [Lit Improvised Torch](Improvised-Torch) |
 | **Where** | In hand, anywhere (works in the dark) |
 | **Time** | 20 |
 | **Result** | 1 × [Lit Clay Oil Lamp](Clay-Oil-Lamp) (equipped in hand) |
@@ -84,3 +84,7 @@ Right-click the unlit item with a **notched plank** and a **tree branch or woode
 | **Weight** | 0.4 |
 | **Light radius** | 9 |
 | **Works as** | Lights fires like a lighter while lit. |
+
+## Used in
+
+- [Light Improvised Torch](Improvised-Torch)

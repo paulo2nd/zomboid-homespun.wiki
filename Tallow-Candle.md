@@ -46,3 +46,8 @@ A dimmer, shorter-lived candle. Like the store candle it can stay lit in your in
 | **Weight** | 0.2 |
 | **Light radius** | 4 |
 | **Works as** | Lights fires like a lighter while lit. |
+
+## Used in
+
+- [Light Improvised Torch](Improvised-Torch)
+- [Light Clay Oil Lamp](Clay-Oil-Lamp)

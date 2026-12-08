@@ -19,7 +19,7 @@ A stick wrapped in a rag or leather and soaked in tallow. It only burns while he
 
 | | |
 |---|---|
-| **Ingredients** | 1 × [Improvised Torch](Improvised-Torch) (must not be empty)<br>1 × Lighter, Lighter - Disposable, Lighter - BBQ, Lighter - Improvised Battery, Magnesium Firestarter, Matchbox, Matchbook or Lit Candle |
+| **Ingredients** | 1 × [Improvised Torch](Improvised-Torch) (must not be empty)<br>1 × Lighter, Lighter - Disposable, Lighter - BBQ, Lighter - Improvised Battery, Magnesium Firestarter, Matchbox, Matchbook, Lit Candle, [Lit Tallow Candle](Tallow-Candle) or [Lit Clay Oil Lamp](Clay-Oil-Lamp) |
 | **Where** | In hand, anywhere (works in the dark) |
 | **Time** | 30 |
 | **Result** | 1 × [Lit Improvised Torch](Improvised-Torch) (equipped in hand) |
@@ -60,3 +60,7 @@ Right-click the unlit item with a **notched plank** and a **tree branch or woode
 | **Weight** | 0.4 |
 | **Light radius** | 11 |
 | **Works as** | Lights fires like a lighter while lit. |
+
+## Used in
+
+- [Light Clay Oil Lamp](Clay-Oil-Lamp)

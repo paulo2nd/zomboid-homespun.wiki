@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/workshop/images/banner_hero.png" alt="Homespun: Pre-Industrial Survival">
 
-Recipe reference for **Homespun: Pre-Industrial Survival** (Project Zomboid, Build 42), version 0.4.0.
+Recipe reference for **Homespun: Pre-Industrial Survival** (Project Zomboid, Build 42), version 0.4.2.
 
 Every handmade item has its own page with the full recipe: ingredients, tools, where to craft it, skill, time and what it gives. Homemade items are always a bit worse than the real thing, and the metal or store-bought originals keep working everywhere.
 
@@ -43,7 +43,7 @@ Every handmade item has its own page with the full recipe: ingredients, tools, w
 
 | | Item | How you get it |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_HideGlue.png" width="32" alt=""> | [Hide Glue](Hide-Glue) | In hand, anywhere, open fire |
+| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_HideGlue.png" width="32" alt=""> | [Hide Glue](Hide-Glue) | In hand, anywhere, open fire · Cooking 2 |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_TreatedTwine.png" width="32" alt=""> | [Tallow-Treated Twine](Tallow-Treated-Twine) | In hand, anywhere, open fire · Tailoring 2 |
 |  | [Fishing Net (treated twine)](Fishing-Net) | In hand, anywhere |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_BoneBuckle.png" width="32" alt=""> | [Bone Buckle](Bone-Buckle) | Any surface · Carving 2 |

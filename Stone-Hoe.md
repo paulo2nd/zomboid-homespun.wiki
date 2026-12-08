@@ -15,7 +15,7 @@ Digs, plows and pulls stumps like a garden hoe, but breaks quickly and hits weak
 | **Where** | Any surface (table, counter, crate...) (can also be done on the floor) |
 | **Skill required** | Knapping 3 |
 | **Time** | 250 |
-| **XP** | Carving 20 |
+| **XP** | Knapping 20 |
 | **Result** | 1 × [Stone Hoe](Stone-Hoe) |
 
 ## Stats

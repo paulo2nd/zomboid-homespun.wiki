@@ -13,7 +13,9 @@ Glue boiled from leather scraps or bones. It repairs the same items as store-bou
 | **Ingredients** | 2 × Leather Strips, Animal Bone or Bone Pieces<br>0.5 L of water |
 | **Tools (kept)** | Tin Can, Tin Can, Saucepan, Copper Saucepan, Cooking Pot, Cooking Pot, Roasting Pan, Ceramic Jar, Glazed Ceramic Jar or [Clay Cooking Pot](Clay-Cooking-Pot) |
 | **Where** | In hand, anywhere; **needs an open fire nearby** (campfire, fireplace, lit stove...) |
+| **Skill required** | Cooking 2 |
 | **Time** | 300 |
+| **XP** | Cooking 3 |
 | **Result** | 1 × [Hide Glue](Hide-Glue) |
 
 ### Fix with Hide Glue
