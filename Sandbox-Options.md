@@ -3,7 +3,7 @@ All options are on the **Homespun** page of the sandbox settings. They are read 
 | Option | Default | Range | What it does |
 |---|---|---|---|
 | Pegs: max Carpentry level | 3 | 1 to 10 | Wooden pegs replace nails only in recipes up to this Carpentry level. 3 = simple level 1 builds. Nails always work. |
-| Pegs per branch | 3 | 1 to 5 | How many wooden pegs one branch gives. |
+| Pegs per branch | 3 | 1 to 5 | How many wooden pegs one branch gives. A plank gives 3 times as many. |
 | Peg carving time | 1.0 | 0.5 to 3 | Multiplier on the time to carve wooden pegs. |
 | Leather hinge and wooden pull: level 1 | on | on / off | Level 1 wooden door and wooden fence gate also accept the leather hinge and the wooden door pull. |
 | Leather hinge and wooden pull: higher levels | off | on / off | Level 2 and 3 wooden doors and the double door also accept them. Metal doors never do. |

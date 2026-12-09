@@ -2,21 +2,21 @@
 
 **Carving**
 
-- [Tallow-Sealed Wooden Lid](Tallow-Sealed-Lid)
-- [Wooden Door Pull](Wooden-Door-Pull)
 - [Wooden Peg](Wooden-Peg)
 - [Bone Buckle](Bone-Buckle)
-- [Reinforced Wooden Tongs](Reinforced-Wooden-Tongs)
+- [Wooden Door Pull](Wooden-Door-Pull)
+- [Tallow-Sealed Wooden Lid](Tallow-Sealed-Lid)
 - [Wooden Gambrel](Wooden-Gambrel)
 - [Wooden Glass Jacks](Wooden-Glass-Jacks)
 - [Bone Shears](Bone-Shears)
+- [Reinforced Wooden Tongs](Reinforced-Wooden-Tongs)
 - [Wooden Wedge](Wooden-Wedge)
 - [Wooden Lever](Wooden-Lever)
 
 **Carpentry**
 
-- [Leather Hinge](Leather-Hinge)
 - [Rough Plank](Rough-Plank)
+- [Leather Hinge](Leather-Hinge)
 
 **Assembly**
 

@@ -10,12 +10,12 @@ Replaces the metal door knob in the level 1 wooden door and the wooden fence gat
 
 | | |
 |---|---|
-| **Ingredients** | 1 × Tree Branch or Wooden Rod |
+| **Ingredients** | 1 × Large Branch |
 | **Tools (kept)** | Sharp knife (any knife, or a sharp stone flake) (must not be dull, wears a little) |
 | **Where** | Any surface (table, counter, crate...) |
-| **Skill required** | Carving 1 |
+| **Skill required** | Carving 2 |
 | **Time** | 100 |
-| **XP** | Carving 5 |
+| **XP** | Carving 20 |
 | **Result** | 1 × [Wooden Door Pull](Wooden-Door-Pull) |
 
 ## Stats

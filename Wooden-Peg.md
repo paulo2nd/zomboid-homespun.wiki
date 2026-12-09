@@ -19,6 +19,19 @@ Carved fastener that replaces nails in simple wooden builds and recipes. Nails s
 | **Result** | 3 × [Wooden Peg](Wooden-Peg) |
 | **Sandbox** | Pegs per branch (default: 3)<br>Peg carving time (default: 1.0) |
 
+### Carve Wooden Pegs from Plank
+
+| | |
+|---|---|
+| **Ingredients** | 1 × Plank |
+| **Tools (kept)** | Sharp knife (any knife, or a sharp stone flake) (must not be dull, wears a little) |
+| **Where** | Any surface (table, counter, crate...) |
+| **Skill required** | Carving 1 |
+| **Time** | 250 |
+| **XP** | Carving 5 |
+| **Result** | 9 × [Wooden Peg](Wooden-Peg) |
+| **Sandbox** | Pegs per branch (default: 3)<br>Peg carving time (default: 1.0) |
+
 ## Stats
 
 | | |

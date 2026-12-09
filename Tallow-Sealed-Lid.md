@@ -10,12 +10,12 @@ A carved wooden lid sealed with tallow. Single use: it is lost when the jar is o
 
 | | |
 |---|---|
-| **Ingredients** | 1 × Tree Branch or Wooden Rod<br>1 × [Tallow](Tallow) or Lard |
+| **Ingredients** | 1 × Plank<br>1 × [Tallow](Tallow) or Lard |
 | **Tools (kept)** | Sharp knife (any knife, or a sharp stone flake) (must not be dull, wears a little) |
 | **Where** | Any surface (table, counter, crate...) |
-| **Skill required** | Carving 1 |
+| **Skill required** | Carving 3 |
 | **Time** | 120 |
-| **XP** | Carving 5 |
+| **XP** | Carving 30 |
 | **Result** | 1 × [Tallow-Sealed Wooden Lid](Tallow-Sealed-Lid) |
 
 ## Stats

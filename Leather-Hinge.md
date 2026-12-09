@@ -13,7 +13,9 @@ Replaces the metal hinge in the level 1 wooden door and the wooden fence gate (a
 | **Ingredients** | 1 × Leather Strips<br>2 × [Wooden Peg](Wooden-Peg) or Nails |
 | **Tools (kept)** | Hammer (wears very little) |
 | **Where** | Any surface (table, counter, crate...) |
+| **Skill required** | Tailoring 1 |
 | **Time** | 80 |
+| **XP** | Tailoring 10 |
 | **Result** | 1 × [Leather Hinge](Leather-Hinge) |
 
 ## Stats

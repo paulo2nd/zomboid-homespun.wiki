@@ -13,9 +13,9 @@ Crude tongs for the forge that last a few crafts instead of breaking on the firs
 | **Ingredients** | 2 × Wooden Rod or Tree Branch<br>1 × [Wooden Peg](Wooden-Peg) or Nails<br>1 × Leather Strips |
 | **Tools (kept)** | Sharp knife (any knife, or a sharp stone flake) or meat cleaver (must not be dull, wears a little) |
 | **Where** | Any surface (table, counter, crate...) |
-| **Skill required** | Carving 2 |
+| **Skill required** | Carving 4 |
 | **Time** | 250 |
-| **XP** | Carving 15 |
+| **XP** | Carving 40 |
 | **Result** | 1 × [Reinforced Wooden Tongs](Reinforced-Wooden-Tongs) |
 
 ## Stats

@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/workshop/images/banner_hero.png" alt="Homespun: Pre-Industrial Survival">
 
-Recipe reference for **Homespun: Pre-Industrial Survival** (Project Zomboid, Build 42), version 0.4.2.
+Recipe reference for **Homespun: Pre-Industrial Survival** (Project Zomboid, Build 42), version 0.4.3.
 
 Every handmade item has its own page with the full recipe: ingredients, tools, where to craft it, skill, time and what it gives. Homemade items are always a bit worse than the real thing, and the metal or store-bought originals keep working everywhere.
 
@@ -10,14 +10,14 @@ Every handmade item has its own page with the full recipe: ingredients, tools, w
 
 | | Item | How you get it |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_SealedLid.png" width="32" alt=""> | [Tallow-Sealed Wooden Lid](Tallow-Sealed-Lid) | Any surface · Carving 1 |
-| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenHandle.png" width="32" alt=""> | [Wooden Door Pull](Wooden-Door-Pull) | Any surface · Carving 1 |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenPeg.png" width="32" alt=""> | [Wooden Peg](Wooden-Peg) | Any surface · Carving 1 |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_BoneBuckle.png" width="32" alt=""> | [Bone Buckle](Bone-Buckle) | Any surface · Carving 2 |
-| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ReinforcedWoodenTongs.png" width="32" alt=""> | [Reinforced Wooden Tongs](Reinforced-Wooden-Tongs) | Any surface · Carving 2 |
+| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenHandle.png" width="32" alt=""> | [Wooden Door Pull](Wooden-Door-Pull) | Any surface · Carving 2 |
+| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_SealedLid.png" width="32" alt=""> | [Tallow-Sealed Wooden Lid](Tallow-Sealed-Lid) | Any surface · Carving 3 |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenGambrel.png" width="32" alt=""> | [Wooden Gambrel](Wooden-Gambrel) | Any surface · Carving 3 |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenJacks.png" width="32" alt=""> | [Wooden Glass Jacks](Wooden-Glass-Jacks) | Any surface · Carving 3 |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_BoneShears.png" width="32" alt=""> | [Bone Shears](Bone-Shears) | Any surface · Carving 4 |
+| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ReinforcedWoodenTongs.png" width="32" alt=""> | [Reinforced Wooden Tongs](Reinforced-Wooden-Tongs) | Any surface · Carving 4 |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenWedge.png" width="32" alt=""> | [Wooden Wedge](Wooden-Wedge) | Any surface · Carving 5 |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenLever.png" width="32" alt=""> | [Wooden Lever](Wooden-Lever) | Any surface · Carving 7 |
 
@@ -25,8 +25,8 @@ Every handmade item has its own page with the full recipe: ingredients, tools, w
 
 | | Item | How you get it |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_LeatherHinge.png" width="32" alt=""> | [Leather Hinge](Leather-Hinge) | Any surface |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_RoughPlank.png" width="32" alt=""> | [Rough Plank](Rough-Plank) | In hand, anywhere |
+| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_LeatherHinge.png" width="32" alt=""> | [Leather Hinge](Leather-Hinge) | Any surface · Tailoring 1 |
 
 ## Assembly
 

@@ -1,1 +1,1 @@
-Generated from the mod's scripts by `scripts/gen_wiki.py` (Homespun 0.4.2). [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850315912) · [Source](https://github.com/paulo2nd/zomboid-homespun)
+Generated from the mod's scripts by `scripts/gen_wiki.py` (Homespun 0.4.3). [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850315912) · [Source](https://github.com/paulo2nd/zomboid-homespun)
