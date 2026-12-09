@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Wooden-Wedge-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenWedge.png" width="64" alt="">
 
 Hardwood wedges driven with a maul or heavy hammer to split logs when you have no saw.

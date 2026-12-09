@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Fishing-Net-pt-BR)
+
 The base game's Fishing Net, made with treated twine instead of wire. Slower than the wire version.
 
 ## How to get it

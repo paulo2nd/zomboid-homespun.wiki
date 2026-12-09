@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Wooden-Peg-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenPeg.png" width="64" alt="">
 
 Carved fastener that replaces nails in simple wooden builds and recipes. Nails still work everywhere. See [Vanilla recipes that accept Homespun items](Vanilla-Recipes-Accepting-Homespun-Items) for the full list.

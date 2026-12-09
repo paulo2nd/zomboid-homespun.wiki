@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Leather-Canteen-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_LeatherCanteen.png" width="64" alt="">
 
 A small leather water bag. Holds 0.4 L and cannot be heated.

@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Clay-Oil-Lamp-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayOilLamp.png" width="64" alt="">
 
 Hand-shaped clay lamp, fired in a kiln. It comes out of the kiln **empty**: refill it before lighting. It doesn't vanish when it runs dry, and each refill needs a new wick. Dimmer than a hurricane lantern, and it only works held in hand.

@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Tallow-Sealed-Lid-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_SealedLid.png" width="64" alt="">
 
 A carved wooden lid sealed with tallow. Single use: it is lost when the jar is opened.

@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Sharpened-Bone-Comb-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_BoneShearingComb.png" width="64" alt="">
 
 Made in two steps, like the game's weapons: carve the head, then fit it to a handle. Shears sheep without metal, but 2.5 times slower than manual shears, and you need **Animal Care 3** to use it.

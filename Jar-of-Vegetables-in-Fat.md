@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Jar-of-Vegetables-in-Fat-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ConfitJar.png" width="64" alt="">
 
 Vegetables preserved under tallow: no vinegar or salt needed, and it comes out ready (no cooking step), but it needs an open fire nearby. It keeps for months, not years like a pickled jar, and it's a bit greasy (unhappiness). Opening it gives back only the empty jar.

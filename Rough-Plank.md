@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Rough-Plank-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_RoughPlank.png" width="64" alt="">
 
 Half of a split log. Carve it into a regular plank. Splitting gives 2 planks per log where a saw gives 3.

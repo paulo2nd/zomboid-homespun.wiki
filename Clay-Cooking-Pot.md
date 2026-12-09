@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Clay-Cooking-Pot-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayCookingPot.png" width="64" alt="">
 
 Shape it on the pottery wheel, fire it in a kiln, then cook soups and stews in it over a fire. Holds 1 L. Fits 4 ingredients (the metal pot fits 6) and serves 2 bowls (the metal pot serves up to 4).

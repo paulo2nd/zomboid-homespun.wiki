@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Leather-Hinge-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_LeatherHinge.png" width="64" alt="">
 
 Replaces the metal hinge in the level 1 wooden door and the wooden fence gate (and, if the server allows, higher-level wooden doors). Metal doors never accept it.

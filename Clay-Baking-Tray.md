@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Clay-Baking-Tray-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayBakingTray.png" width="64" alt="">
 
 Shape it on the pottery wheel and fire it in a kiln, then use it for the five cookie recipes. The cookie recipes are learned like the base ones (magazine or Cooking 7). Bake the tray, then take the cookies out.

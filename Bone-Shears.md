@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Bone-Shears-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_BoneShears.png" width="64" alt="">
 
 Bone blades pinned together. They count as scissors (cloth, leather, tailoring), but wear out quickly. Repair them with glue.

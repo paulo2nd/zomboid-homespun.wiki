@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Leather-Rain-Collector-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_RainCollectorLeather.png" width="64" alt="">
 
 A rain collector made with leather instead of a tarp. It holds 60% of what the tarp collector holds. Build it from the building menu (Outdoors); it can be rotated.

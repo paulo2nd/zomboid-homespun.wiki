@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Wooden-Door-Pull-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenHandle.png" width="64" alt="">
 
 Replaces the metal door knob in the level 1 wooden door and the wooden fence gate. A door built with it has no key.

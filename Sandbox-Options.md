@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Sandbox-Options-pt-BR)
+
 All options are on the **Homespun** page of the sandbox settings. They are read when the world loads, on the server and on every client, so they work the same in multiplayer.
 
 | Option | Default | Range | What it does |

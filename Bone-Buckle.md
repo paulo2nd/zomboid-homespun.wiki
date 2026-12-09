@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Bone-Buckle-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_BoneBuckle.png" width="64" alt="">
 
 Carved bone buckle. Works like a buckle in every leather, belt and armor recipe that asks for one.

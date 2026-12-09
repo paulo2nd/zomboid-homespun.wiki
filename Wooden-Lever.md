@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Wooden-Lever-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenLever.png" width="64" alt="">
 
 A heavy carved lever that pulls planks off barricades. It can't force doors open and is a poor weapon.

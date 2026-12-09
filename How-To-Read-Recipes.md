@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](How-To-Read-Recipes-pt-BR)
+
 Each recipe on this wiki is shown as a table, taken straight from the mod's scripts.
 
 | Field | Meaning |

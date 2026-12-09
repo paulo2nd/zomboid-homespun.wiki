@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Animal-Fat-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_AnimalFat.png" width="64" alt="">
 
 Raw fat you get when butchering an animal. It spoils like meat, so render it into [Tallow](Tallow) soon. The amount depends on the animal (based on how fatty its meat is in the base game); the game then scales it by the animal's size, the butchering yield and your skill.

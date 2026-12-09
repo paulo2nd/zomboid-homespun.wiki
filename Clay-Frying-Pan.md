@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Clay-Frying-Pan-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayFryingPan.png" width="64" alt="">
 
 Shape it on the pottery wheel and fire it in a kiln. Holds a stir-fry of up to 3 ingredients (the metal pan holds 4). It is not a weapon.

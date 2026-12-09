@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Improvised-Torch-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_TallowTorch.png" width="64" alt="">
 
 A stick wrapped in a rag or leather and soaked in tallow. It only burns while held in hand and goes out when you put it away or drop it. It can't be refuelled: when it burns out, make a new one. While lit it lights fires like a lighter (campfires, fireplaces, forges, kilns), but not cigarettes.

@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Reinforced-Wooden-Tongs-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ReinforcedWoodenTongs.png" width="64" alt="">
 
 Crude tongs for the forge that last a few crafts instead of breaking on the first. They still wear out far faster than iron tongs, and don't work where iron tongs are required.

@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Stone-Hoe-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_StoneHoe.png" width="64" alt="">
 
 Digs, plows and pulls stumps like a garden hoe, but breaks quickly and hits weakly.

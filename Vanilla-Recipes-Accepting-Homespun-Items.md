@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Vanilla-Recipes-Accepting-Homespun-Items-pt-BR)
+
 Some base-game recipes and builds ask for metal parts that Homespun replaces. These keep the original item and **also** accept the Homespun one, so loot still works. The list is generated from the mod's own tables and follows the server's sandbox options.
 
 ## Wooden Peg

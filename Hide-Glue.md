@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Hide-Glue-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_HideGlue.png" width="64" alt="">
 
 Glue boiled from leather scraps or bones. It repairs the same items as vanilla glue, but each repair uses more.

@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Wooden-Gambrel-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenGambrel.png" width="64" alt="">
 
 A carved spreader pole tied with twine. Replaces the large hook in the butcher hook build.

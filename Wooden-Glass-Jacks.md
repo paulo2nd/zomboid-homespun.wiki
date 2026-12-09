@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Wooden-Glass-Jacks-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_WoodenJacks.png" width="64" alt="">
 
 Green-wood tongs for glassblowing. They count as pliers but burn up fast.

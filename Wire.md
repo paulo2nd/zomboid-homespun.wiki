@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Wire-pt-BR)
+
 In the base game the draw plate can be forged but nothing uses it, and wire only comes from loot. Without wire there is no large wooden bucket, and without the bucket no Forge. This recipe draws a quarter bar into a spool of wire at the primitive forge (one spool = 10 nails, the same as forging nails from that iron directly).
 
 ## How to get it

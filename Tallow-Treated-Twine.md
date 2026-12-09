@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Tallow-Treated-Twine-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_TreatedTwine.png" width="64" alt="">
 
 Twine greased with tallow. It replaces the wire in the fishing net.

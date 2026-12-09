@@ -1,3 +1,5 @@
+🇧🇷 [Português (Brasil)](Tallow-pt-BR)
+
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_Tallow.png" width="64" alt="">
 
 Rendered animal fat. It doesn't spoil, and it is the fuel and sealant behind most of the fire and light items. Lard from the base game works in its place in most recipes.
