@@ -30,7 +30,7 @@
 
 **Pottery**
 
-- [Clay Baking Tray and Cookies](Clay-Baking-Tray)
+- [Clay Baking Tray](Clay-Baking-Tray)
 - [Clay Cooking Pot](Clay-Cooking-Pot)
 - [Clay Frying Pan](Clay-Frying-Pan)
 - [Clay Oil Lamp](Clay-Oil-Lamp)

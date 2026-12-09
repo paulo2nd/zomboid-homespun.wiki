@@ -46,7 +46,7 @@ Every handmade item has its own page with the full recipe: ingredients, tools, w
 
 | | Item | How you get it |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayBakingTray.png" width="32" alt=""> | [Clay Baking Tray and Cookies](Clay-Baking-Tray) | Pottery wheel, then a kiln |
+| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayBakingTray.png" width="32" alt=""> | [Clay Baking Tray](Clay-Baking-Tray) | Pottery wheel, then a kiln |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayCookingPot.png" width="32" alt=""> | [Clay Cooking Pot](Clay-Cooking-Pot) | Pottery wheel, then a kiln |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayFryingPan.png" width="32" alt=""> | [Clay Frying Pan](Clay-Frying-Pan) | Pottery wheel, then a kiln |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayOilLamp.png" width="32" alt=""> | [Clay Oil Lamp](Clay-Oil-Lamp) | Any surface, then a kiln |

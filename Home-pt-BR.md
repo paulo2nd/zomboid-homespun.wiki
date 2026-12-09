@@ -46,7 +46,7 @@ Cada item feito à mão tem a sua página com a receita completa: ingredientes, 
 
 | | Item | Como se consegue |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayBakingTray.png" width="32" alt=""> | [Assadeira de barro e biscoitos](Clay-Baking-Tray-pt-BR) | Torno de oleiro, depois o forno |
+| <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayBakingTray.png" width="32" alt=""> | [Assadeira de barro](Clay-Baking-Tray-pt-BR) | Torno de oleiro, depois o forno |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayFryingPan.png" width="32" alt=""> | [Frigideira de barro](Clay-Frying-Pan-pt-BR) | Torno de oleiro, depois o forno |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayOilLamp.png" width="32" alt=""> | [Lamparina de barro](Clay-Oil-Lamp-pt-BR) | Qualquer superfície, depois o forno |
 | <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_ClayCookingPot.png" width="32" alt=""> | [Panela de barro](Clay-Cooking-Pot-pt-BR) | Torno de oleiro, depois o forno |
