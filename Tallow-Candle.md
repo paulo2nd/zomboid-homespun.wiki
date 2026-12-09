@@ -1,8 +1,8 @@
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/mod/42/media/textures/Item_HS_TallowCandle.png" width="64" alt="">
 
-A dimmer, shorter-lived candle. Like the store candle it can stay lit in your inventory and lights cigarettes.
+A dimmer, shorter-lived candle. Like the vanilla candle it can stay lit in your inventory and lights cigarettes.
 
-> In game: *Dimmer and shorter-lived than a store candle.*
+> In game: *Dimmer and shorter-lived than the vanilla candle.*
 
 ## How to get it
 

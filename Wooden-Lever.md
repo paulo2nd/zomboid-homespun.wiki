@@ -26,4 +26,4 @@ A heavy carved lever that pulls planks off barricades. It can't force doors open
 | **Weight** | 2.0 |
 | **Durability** | 4 |
 | **Damage** | 0.4 to 0.55 |
-| **Works as** | Removes barricade planks.<br>Burns as fire fuel.<br>Can be repaired with glue (store-bought or [Hide Glue](Hide-Glue)). |
+| **Works as** | Removes barricade planks.<br>Burns as fire fuel.<br>Can be repaired with glue (vanilla or [Hide Glue](Hide-Glue)). |

@@ -25,5 +25,5 @@ Digs, plows and pulls stumps like a garden hoe, but breaks quickly and hits weak
 | **Weight** | 2.2 |
 | **Durability** | 4 |
 | **Damage** | 0.3 to 0.85 |
-| **Works as** | Digs and plows like a garden hoe.<br>Pulls tree stumps.<br>Can be repaired with glue (store-bought or [Hide Glue](Hide-Glue)). |
+| **Works as** | Digs and plows like a garden hoe.<br>Pulls tree stumps.<br>Can be repaired with glue (vanilla or [Hide Glue](Hide-Glue)). |
 | **Sandbox** | Stone Hoe: durability (default: 4) |

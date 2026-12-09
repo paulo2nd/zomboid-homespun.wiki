@@ -1,8 +1,8 @@
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/workshop/images/banner_hero.png" alt="Homespun: Pre-Industrial Survival">
 
-Recipe reference for **Homespun: Pre-Industrial Survival** (Project Zomboid, Build 42), version 0.4.3.
+Recipe reference for **Homespun: Pre-Industrial Survival** (Project Zomboid, Build 42), version 0.4.4.
 
-Every handmade item has its own page with the full recipe: ingredients, tools, where to craft it, skill, time and what it gives. Homemade items are always a bit worse than the real thing, and the metal or store-bought originals keep working everywhere.
+Every handmade item has its own page with the full recipe: ingredients, tools, where to craft it, skill, time and what it gives. Homemade items are always a bit worse than the real thing, and the metal or vanilla originals keep working everywhere.
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850315912) · [Source code](https://github.com/paulo2nd/zomboid-homespun) · [Changelog](https://github.com/paulo2nd/zomboid-homespun/blob/main/CHANGELOG.md)
 

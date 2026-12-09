@@ -24,4 +24,4 @@ Bone blades pinned together. They count as scissors (cloth, leather, tailoring),
 |---|---|
 | **Weight** | 0.3 |
 | **Durability** | 5 |
-| **Works as** | Counts as **scissors** in every recipe that asks for them.<br>Can be repaired with glue (store-bought or [Hide Glue](Hide-Glue)). |
+| **Works as** | Counts as **scissors** in every recipe that asks for them.<br>Can be repaired with glue (vanilla or [Hide Glue](Hide-Glue)). |
