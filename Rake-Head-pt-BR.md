@@ -1,6 +1,6 @@
 🇺🇸 [English](Rake-Head)
 
-O jogo base não tem receita para forjar cabeça de ancinho, só a de forcado de jardim. Esta copia a receita vanilla da cabeça de forcado na forja avançada, como a cabeça de picareta vanilla, que também usa bloco de aço perfurado. O mesmo bloco de aço e as mesmas ferramentas, mas 8 carvões em vez de 6 e 50% mais tempo, porque a cabeça do ancinho é mais larga. Como a do forcado, exige Ferraria 8 e é aprendida sozinha na Ferraria 10, ou pesquisando um ancinho ou uma cabeça de ancinho. Encaixe a cabeça num cabo longo com a receita vanilla de montagem para ter o ancinho.
+O jogo base não tem receita para forjar cabeça de ancinho. Esta faz a cabeça na forja avançada com um bloco de aço perfurado e 8 carvões, usando martelo de bola, tenaz e punção de metalurgia. Exige Ferraria 8 e é aprendida sozinha na Ferraria 10, ou pesquisando um ancinho ou uma cabeça de ancinho. Encaixe a cabeça num cabo longo com a receita vanilla de montagem para ter o ancinho.
 
 ## Como conseguir
 

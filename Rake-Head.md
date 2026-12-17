@@ -1,6 +1,6 @@
 🇧🇷 [Português (Brasil)](Rake-Head-pt-BR)
 
-The base game has no recipe to forge a rake head, only the garden fork head. This one copies the vanilla garden fork head recipe at the advanced forge, like the vanilla pick axe head that also uses a pierced steel block. Same steel block and the same tools, but 8 charcoal instead of 6 and 50% more time, since the rake head is wider. Like the fork head, it needs Blacksmithing 8 and is learned automatically at Blacksmithing 10, or by researching a rake or a rake head. Put the head on a long stick with the vanilla assembly recipe to get a rake.
+The base game has no recipe to forge a rake head. This one makes it at the advanced forge from a pierced steel block and 8 charcoal, with a ball-peen hammer, tongs and a metalworking punch. It needs Blacksmithing 8 and is learned automatically at Blacksmithing 10, or by researching a rake or a rake head. Put the head on a long stick with the vanilla assembly recipe to get a rake.
 
 ## How to get it
 
