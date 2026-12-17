@@ -11,7 +11,7 @@ Todas as opções ficam na página **Homespun** das configurações de sandbox. 
 | Dobradiça de couro e puxador: níveis acima | desligada | liga / desliga | As portas de madeira nível 2 e 3 e a porta dupla também aceitam. Portas de metal nunca. |
 | Gordura no abate | 1.0 | 0.25 a 3 | Multiplicador da gordura que cada animal rende. |
 | Gordura por sebo | 2 | 1 a 4 | Quantas gorduras são precisas para derreter um sebo. |
-| Duração da tocha improvisada | 1.0 | 0.5 a 1.9 | Multiplicador do tempo de queima da tocha. Mesmo no máximo ela gasta mais rápido que a vela vanilla. |
+| Duração da tocha improvisada | 1.0 | 0.5 a 1.9 | Multiplicador do tempo de queima da tocha. Mesmo no máximo ela dura menos que o lampião. |
 | Pranchas brutas por tora | 2 | 1 a 2 | Quantas pranchas brutas rachar uma tora com cunhas rende (a serra de metal dá 3 tábuas). |
 | Entalhe para cunhas | 5 | 2 a 7 | Nível de Entalhe exigido para entalhar cunhas de madeira. |
 | Cola de couro por conserto | 3 | 3 a 5 | Usos de cola de couro por conserto (a cola vanilla gasta 2). |

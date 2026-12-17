@@ -11,7 +11,7 @@ All options are on the **Homespun** page of the sandbox settings. They are read 
 | Leather hinge and wooden pull: higher levels | off | on / off | Level 2 and 3 wooden doors and the double door also accept them. Metal doors never do. |
 | Animal fat from butchering | 1.0 | 0.25 to 3 | Multiplier on the animal fat each animal gives. |
 | Fat per tallow | 2 | 1 to 4 | How much animal fat it takes to render one tallow. |
-| Improvised torch duration | 1.0 | 0.5 to 1.9 | Multiplier on how long the improvised torch burns. Even at the maximum it burns faster than the vanilla candle. |
+| Improvised torch duration | 1.0 | 0.5 to 1.9 | Multiplier on how long the improvised torch burns. Even at the maximum it burns for less time than the hurricane lantern. |
 | Rough planks per log | 2 | 1 to 2 | How many rough planks splitting a log with wedges gives (a metal saw gives 3 planks). |
 | Carving level for wedges | 5 | 2 to 7 | Carving level required to carve wooden wedges. |
 | Hide glue per repair | 3 | 3 to 5 | Hide glue uses per repair (vanilla glue uses 2). |

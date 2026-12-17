@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/workshop/images/banner_hero.png" alt="Homespun: Pre-Industrial Survival">
 
-Recipe reference for **Homespun: Pre-Industrial Survival** (Project Zomboid, Build 42), version 0.4.4.
+Recipe reference for **Homespun: Pre-Industrial Survival** (Project Zomboid, Build 42), version 0.5.0.
 
 Every handmade item has its own page with the full recipe: ingredients, tools, where to craft it, skill, time and what it gives. Homemade items are always a bit worse than the real thing, and the metal or vanilla originals keep working everywhere.
 
@@ -86,6 +86,7 @@ Every handmade item has its own page with the full recipe: ingredients, tools, w
 |---|---|---|
 |  | [Fishing Net (treated twine)](Fishing-Net) | In hand, anywhere |
 |  | [Wire (draw plate)](Wire) | Primitive forge · Blacksmithing 2 |
+|  | [Rake Head (forge)](Rake-Head) | Advanced forge · Blacksmithing 8 |
 |  | [Stone Mace Head (no metal tools)](Stone-Mace-Head) | Any surface · Masonry 8 |
 
 ## More

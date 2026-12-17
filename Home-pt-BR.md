@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/paulo2nd/zomboid-homespun/main/workshop/images/banner_hero.png" alt="Homespun: Pre-Industrial Survival">
 
-Referência de receitas do **Homespun: Pre-Industrial Survival** (Project Zomboid, Build 42), versão 0.4.4.
+Referência de receitas do **Homespun: Pre-Industrial Survival** (Project Zomboid, Build 42), versão 0.5.0.
 
 Cada item feito à mão tem a sua página com a receita completa: ingredientes, ferramentas, onde fazer, perícia, tempo e o que rende. Itens caseiros são sempre um pouco piores que os de verdade, e os originais de metal ou do jogo continuam funcionando em tudo.
 
@@ -86,6 +86,7 @@ Cada item feito à mão tem a sua página com a receita completa: ingredientes, 
 |---|---|---|
 |  | [Rede de pesca (barbante tratado)](Fishing-Net-pt-BR) | Na mão, em qualquer lugar |
 |  | [Arame (fieira)](Wire-pt-BR) | Forja primitiva · Ferraria 2 |
+|  | [Cabeça de ancinho (forja)](Rake-Head-pt-BR) | Forja avançada · Ferraria 8 |
 |  | [Cabeça de maça de pedra (sem ferramentas de metal)](Stone-Mace-Head-pt-BR) | Qualquer superfície · Alvenaria 8 |
 
 ## Mais

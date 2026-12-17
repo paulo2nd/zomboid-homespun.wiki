@@ -60,6 +60,7 @@
 
 - [Fishing Net (treated twine)](Fishing-Net)
 - [Wire (draw plate)](Wire)
+- [Rake Head (forge)](Rake-Head)
 - [Stone Mace Head (no metal tools)](Stone-Mace-Head)
 
 **More**
